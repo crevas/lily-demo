@@ -1,0 +1,4 @@
+name: first-tree
+summary: Context Tree reader and maintainer for source repositories.
+instructions: |
+  Use the first-tree CLI for managed Context Tree operations. Read the bound tree before making decisions that depend on shared repository context.

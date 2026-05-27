@@ -1,0 +1,4 @@
+name: first-tree-onboarding
+summary: Onboards source repos to Context Tree.
+instructions: |
+  Use first-tree tree init/bind/publish and avoid hand-editing managed binding blocks.

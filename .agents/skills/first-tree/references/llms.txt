@@ -1,0 +1,1 @@
+First Tree stores durable team context outside source repos. Use CLI-managed binding metadata as the source of truth. Read the bound tree before making context-sensitive changes and update it when durable context changes.

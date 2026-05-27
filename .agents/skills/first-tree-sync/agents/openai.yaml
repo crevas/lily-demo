@@ -1,0 +1,4 @@
+name: first-tree-sync
+summary: Syncs and reads bound Context Tree context.
+instructions: |
+  Locate the bound tree, refresh it when possible, and read relevant context nodes.

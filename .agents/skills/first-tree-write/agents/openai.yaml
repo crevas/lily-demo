@@ -1,0 +1,4 @@
+name: first-tree-write
+summary: Maintains durable Context Tree content.
+instructions: |
+  Update tree Markdown only for durable context, decisions, ownership, and workflow rules.

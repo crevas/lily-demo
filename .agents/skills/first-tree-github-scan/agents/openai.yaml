@@ -1,0 +1,4 @@
+name: first-tree-github-scan
+summary: Adds Context Tree awareness to GitHub scan work.
+instructions: |
+  Resolve first-tree binding metadata and use it while triaging GitHub notifications.

@@ -1,0 +1,4 @@
+name: github-scan
+summary: GitHub notification triage.
+instructions: |
+  Inspect the GitHub item, use local context first, and update labels or comments only when requested by the workflow.
